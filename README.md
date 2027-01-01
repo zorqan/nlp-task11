@@ -37,10 +37,12 @@ Python 3.13. A GPU is needed only for `bert.py`.
     python bert.py
     python analyse.py
 
-## Run on Google Colab
+## The notebook
 
-Open `Group11_Task11.ipynb`, choose the T4 GPU under Runtime > Change runtime type,
-then Runtime > Run all. BERT takes about ten minutes.
+`Group11_Task11.ipynb` has the whole project in one file, with explanations, results and charts.
+It runs in Google Colab or Jupyter in about a minute and loads our saved BERT results.
+To train BERT again, choose the T4 GPU under Runtime > Change runtime type and set
+`RETRAIN_BERT = True` in the first code cell. Training takes about ten minutes.
 
 The split seed is 42. The BERT seeds are 42, 43 and 44. GPU arithmetic is not fully
 deterministic, so BERT scores can move slightly between runs.
